@@ -1,0 +1,776 @@
+
+
+
+
+Claim offer
+
+Pasted text.txt
+Document
+generate or publish
+
+It depends on the platform you're referring to.
+
+Generate = create the website files (HTML, CSS, JavaScript, images, etc.).
+
+Publish = make the website live on the internet so people can access it.
+
+From the file you uploaded, you already have a complete HTML landing page for Mozil Cool Performance. 
+
+
+If your goal is to make it accessible online, you need to publish it.
+
+Here are some easy options:
+
+GitHub Pages (Free)
+
+Upload the HTML file to a GitHub repository.
+
+Enable GitHub Pages.
+
+Your website will be live with a free URL.
+
+Netlify (Free, easiest)
+
+Drag and drop the HTML file (or project folder).
+
+Netlify instantly publishes your website.
+
+Vercel (Free)
+
+Import your project from GitHub or upload it.
+
+One-click deployment.
+
+If you meant the button in an AI website builder (e.g. Lovable, Bolt, v0, Replit, etc.), then:
+
+Choose Generate if you still want the AI to create or modify the website.
+
+Choose Publish if you're satisfied with the current design and want to make it live.
+
+Since your landing page already appears complete, Publish is the appropriate choice.
+
+
+how to use github
+
+If your goal is to publish your Mozil Cool Performance website for free, GitHub Pages is one of the best options. Here's a beginner-friendly guide.
+
+Step 1: Create a GitHub account
+Go to https://github.com
+
+Click Sign up.
+
+Verify your email.
+
+Step 2: Create a new repository
+Click the + icon (top-right).
+
+Select New repository.
+
+Repository name:
+
+mozil-cool-performance
+Select Public.
+
+Click Create repository.
+
+Step 3: Prepare your files
+Your project should look like this:
+
+mozil-cool-performance/
+│
+├── index.html
+├── images/
+├── css/
+└── js/
+If your website is only one HTML file (like the one you uploaded), rename it to:
+
+index.html
+GitHub Pages automatically looks for index.html.
+
+Step 4: Upload files
+Inside your repository:
+
+Click Add file
+
+Upload files
+
+Drag your index.html into the page.
+
+Click Commit changes.
+
+Step 5: Enable GitHub Pages
+Open Settings.
+
+Click Pages on the left.
+
+Under Source, choose:
+
+Deploy from a branch
+Branch:
+
+main
+Folder:
+
+/ (root)
+Click Save.
+
+Step 6: Wait 1–2 minutes
+GitHub will build your website.
+
+You'll get a URL similar to:
+
+https://yourusername.github.io/mozil-cool-performance/
+Example:
+
+https://john123.github.io/mozil-cool-performance/
+Step 7: Update your website
+Whenever you want to make changes:
+
+Edit index.html.
+
+Upload the new version.
+
+Commit the changes.
+
+GitHub automatically updates your live website in about a minute.
+
+Optional: Buy your own domain
+Instead of:
+
+https://yourusername.github.io/mozil-cool-performance/
+you can later connect a custom domain like:
+
+www.mozilcoolperformance.com
+I can also help you make your website look more professional
+From the HTML you uploaded, I noticed a few improvements that would make it look more polished:
+
+Replace the placeholder avatar images with real customer photos or initials.
+
+Compress and host images locally for faster loading.
+
+Add a Google Maps section.
+
+Add a proper Facebook/Instagram/TikTok link instead of #.
+
+Improve SEO (title, Open Graph, keywords, favicon).
+
+Add a loading animation and smooth scroll effects.
+
+Make the WhatsApp button show a pre-filled message with the selected service.
+
+These changes can make the site feel much more like a professionally built business website.
+
+Meet Codex in the desktop app
+A coding agent that helps you build and ship with AI, included for free in your ChatGPT plan.
+
+Download the app
+
+Learn more
+
+
+<!DOCTYPE html>
+
+<html lang="ms" class="scroll-smooth"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Mozil Cool Performance | Pakar Servis Aircond Anda</title> <meta name="description" content="Pakar servis, cuci, dan baiki aircond. Perkhidmatan pantas, harga telus dan juruteknik bertauliah. Tempah slot anda hari ini!">
+
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- FontAwesome untuk Ikon -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Konfigurasi Tema Tailwind -->
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                fontFamily: {
+                    sans: ['Inter', 'sans-serif'],
+                },
+                colors: {
+                    brand: {
+                        50: '#f0f9ff',
+                        100: '#e0f2fe',
+                        500: '#0ea5e9', // Cyan/Blue muda sesuai untuk 'Cooling'
+                        600: '#0284c7',
+                        700: '#0369a1',
+                        900: '#0c4a6e',
+                    }
+                }
+            }
+        }
+    }
+</script>
+
+<style>
+    /* Gaya tambahan untuk animasi lembut */
+    .fade-in-up {
+        animation: fadeInUp 0.8s ease-out forwards;
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    @keyframes fadeInUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    .delay-100 { animation-delay: 0.1s; }
+    .delay-200 { animation-delay: 0.2s; }
+    .delay-300 { animation-delay: 0.3s; }
+</style>
+</head> <body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+<!-- Navbar -->
+<nav class="fixed w-full z-50 top-0 transition-all duration-300 bg-white/90 backdrop-blur-md shadow-sm" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            <!-- Logo -->
+            <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="window.scrollTo(0,0)">
+                <div class="text-brand-600 text-3xl mr-2"><i class="fa-solid fa-snowflake"></i></div>
+                <span class="font-bold text-xl md:text-2xl text-brand-900 tracking-tight">MOZIL COOL PERFORMANCE</span>
+            </div>
+            
+            <!-- Menu Desktop -->
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="#kelebihan" class="text-gray-600 hover:text-brand-600 font-medium transition">Kelebihan</a>
+                <a href="#servis" class="text-gray-600 hover:text-brand-600 font-medium transition">Pakej Servis</a>
+                <a href="#testimoni" class="text-gray-600 hover:text-brand-600 font-medium transition">Testimoni</a>
+                <a href="#faq" class="text-gray-600 hover:text-brand-600 font-medium transition">Soalan Lazim</a>
+                <a href="#hubungi" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-2.5 rounded-full font-semibold shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5">
+                    Tempah Sekarang
+                </a>
+            </div>
+
+            <!-- Butang Menu Mobile -->
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-button" class="text-gray-600 hover:text-brand-600 focus:outline-none p-2">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-100 shadow-xl absolute w-full">
+        <div class="px-4 pt-2 pb-6 space-y-2">
+            <a href="#kelebihan" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:bg-brand-50 hover:text-brand-600">Kelebihan</a>
+            <a href="#servis" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:bg-brand-50 hover:text-brand-600">Pakej Servis</a>
+            <a href="#testimoni" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:bg-brand-50 hover:text-brand-600">Testimoni</a>
+            <a href="#faq" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:bg-brand-50 hover:text-brand-600">Soalan Lazim</a>
+            <a href="#hubungi" class="block text-center mt-4 bg-brand-600 text-white px-5 py-3 rounded-md font-semibold">Tempah Sekarang</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden bg-brand-900">
+    <!-- Latar Belakang Abstrak Biru -->
+    <div class="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1527623912154-159e195729be?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-brand-900 via-brand-800 to-transparent opacity-90"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <!-- Teks Copywriting -->
+            <div class="text-white fade-in-up">
+                <span class="inline-block py-1 px-3 rounded-full bg-brand-500/30 text-brand-100 text-sm font-semibold mb-6 border border-brand-400/50">
+                    <i class="fa-solid fa-bolt mr-2 text-yellow-300"></i>Pakar Servis HVAC Anda
+                </span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+                    Aircond Tak Sejuk? <br> Air Menitik & Berbau?
+                </h1>
+                <p class="text-lg md:text-xl text-brand-100 mb-8 max-w-lg leading-relaxed">
+                    Kembalikan kesegaran dan keselesaan rumah anda hari ini. Kami di <strong>Mozil Cool Performance</strong> sedia membantu dengan pantas, telus dan harga yang berpatutan.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#hubungi" class="bg-yellow-400 hover:bg-yellow-500 text-brand-900 text-center px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1">
+                        <i class="fa-brands fa-whatsapp mr-2"></i> Dapatkan Sebut Harga
+                    </a>
+                    <a href="#servis" class="bg-white/10 hover:bg-white/20 border border-white/30 text-white text-center px-8 py-4 rounded-full font-semibold text-lg transition-all backdrop-blur-sm">
+                        Lihat Pakej Kami
+                    </a>
+                </div>
+                
+                <div class="mt-8 flex items-center gap-4 text-sm text-brand-200">
+                    <div class="flex -space-x-2">
+                        <img class="w-8 h-8 rounded-full border-2 border-brand-900" src="https://i.pravatar.cc/100?img=1" alt="Pelanggan">
+                        <img class="w-8 h-8 rounded-full border-2 border-brand-900" src="https://i.pravatar.cc/100?img=2" alt="Pelanggan">
+                        <img class="w-8 h-8 rounded-full border-2 border-brand-900" src="https://i.pravatar.cc/100?img=3" alt="Pelanggan">
+                    </div>
+                    <p>Dipercayai oleh lebih <strong class="text-white">1,000+</strong> pelanggan.</p>
+                </div>
+            </div>
+            
+            <!-- Gambar Hero / Ilustrasi -->
+            <div class="hidden lg:block fade-in-up delay-200 relative">
+                <div class="absolute inset-0 bg-brand-500 rounded-full blur-3xl opacity-30 animate-pulse"></div>
+                <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Juruteknik Servis Aircond" class="relative rounded-2xl shadow-2xl border-4 border-white/10 rotate-2 hover:rotate-0 transition-transform duration-500">
+                
+                <!-- Lencana Terapung -->
+                <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl flex items-center gap-4 animate-bounce" style="animation-duration: 3s;">
+                    <div class="bg-green-100 p-3 rounded-full text-green-600">
+                        <i class="fa-solid fa-shield-halved text-2xl"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-gray-500 font-semibold uppercase">Jaminan Servis</p>
+                        <p class="font-bold text-gray-800">Waranti 30 Hari</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Seksyen Kelebihan (Kenapa Pilih Kami) -->
+<section id="kelebihan" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 fade-in-up">
+            <h2 class="text-brand-600 font-bold tracking-wide uppercase text-sm mb-2">Kenapa Pilih Kami</h2>
+            <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900">Kami Bukan Sekadar Cuci Filter</h3>
+            <p class="mt-4 text-lg text-gray-600">Ramai yang tertipu dengan servis murah tapi masalah berulang. Di Mozil Cool Performance, kami fokus pada penyelesaian jangka panjang.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Kad 1 -->
+            <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 fade-in-up delay-100 group">
+                <div class="w-14 h-14 bg-brand-100 text-brand-600 rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition-colors">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <h4 class="text-xl font-bold text-gray-900 mb-3">Juruteknik Pakar</h4>
+                <p class="text-gray-600 text-sm leading-relaxed">Pasukan kami terlatih dan berpengalaman luas menangani pelbagai jenama dan masalah aircond.</p>
+            </div>
+            <!-- Kad 2 -->
+            <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 fade-in-up delay-200 group">
+                <div class="w-14 h-14 bg-brand-100 text-brand-600 rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition-colors">
+                    <i class="fa-solid fa-tags"></i>
+                </div>
+                <h4 class="text-xl font-bold text-gray-900 mb-3">Harga Telus</h4>
+                <p class="text-gray-600 text-sm leading-relaxed">Tiada caj tersembunyi. Kami akan periksa dan beri sebut harga dahulu sebelum kerja dimulakan.</p>
+            </div>
+            <!-- Kad 3 -->
+            <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 fade-in-up delay-300 group">
+                <div class="w-14 h-14 bg-brand-100 text-brand-600 rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition-colors">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                </div>
+                <h4 class="text-xl font-bold text-gray-900 mb-3">Respons Pantas</h4>
+                <p class="text-gray-600 text-sm leading-relaxed">Panas tak boleh bincang? Kami faham. Kami utamakan ketepatan masa untuk tiba ke rumah anda.</p>
+            </div>
+            <!-- Kad 4 -->
+            <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 fade-in-up delay-300 group">
+                <div class="w-14 h-14 bg-brand-100 text-brand-600 rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition-colors">
+                    <i class="fa-solid fa-medal"></i>
+                </div>
+                <h4 class="text-xl font-bold text-gray-900 mb-3">Kerja Kemas</h4>
+                <p class="text-gray-600 text-sm leading-relaxed">Kami pastikan kawasan kerja dibersihkan selepas servis. Tiada kotoran ditinggalkan.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Seksyen Pakej Servis -->
+<section id="servis" class="py-20 bg-brand-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-brand-600 font-bold tracking-wide uppercase text-sm mb-2">Pakej & Harga</h2>
+            <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900">Pilih Servis Mengikut Keperluan Anda</h3>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Pakej 1 -->
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden border border-gray-100 flex flex-col relative">
+                <div class="p-8 flex-grow">
+                    <h4 class="text-2xl font-bold text-gray-900 mb-2">Servis Biasa <br><span class="text-lg font-medium text-gray-500">(Normal Service)</span></h4>
+                    <div class="my-6">
+                        <span class="text-4xl font-extrabold text-brand-600">RM 70</span>
+                        <span class="text-gray-500">/ 1HP</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6">Sesuai untuk penyelenggaraan berkala setiap 3-4 bulan. Mengembalikan kesejukan optimum.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Cuci Filter & Cover Indoor
+                        </li>
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Cuci Blower & Evaporator Coil
+                        </li>
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Flush Saluran Air (Drain Pipe)
+                        </li>
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Semak Tekanan Gas
+                        </li>
+                    </ul>
+                </div>
+                <div class="p-4 bg-gray-50 mt-auto">
+                    <a href="https://wa.me/60194462004?text=Hai%20Mozil%20Cool%20Performance,%20saya%20nak%20tanya%20pasal%20Normal%20Service" target="_blank" class="block w-full text-center bg-white border-2 border-brand-600 text-brand-600 hover:bg-brand-600 hover:text-white font-bold py-3 rounded-xl transition-colors">
+                        Pilih Pakej Ini
+                    </a>
+                </div>
+            </div>
+
+            <!-- Pakej 2 (Popular) -->
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border-2 border-brand-500 flex flex-col relative transform md:-translate-y-4">
+                <div class="absolute top-0 inset-x-0 h-10 bg-gradient-to-r from-brand-500 to-brand-600 flex items-center justify-center">
+                    <span class="text-white text-xs font-bold uppercase tracking-wider">Paling Popular 🔥</span>
+                </div>
+                <div class="p-8 pt-16 flex-grow">
+                    <h4 class="text-2xl font-bold text-gray-900 mb-2">Servis Kimia <br><span class="text-lg font-medium text-gray-500">(Chemical Wash)</span></h4>
+                    <div class="my-6">
+                        <span class="text-4xl font-extrabold text-brand-600">RM 130</span>
+                        <span class="text-gray-500">/ 1HP</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6">Penyelesaian untuk masalah air menitik, bau busuk atau aircond langsung tak sejuk walau baru diservis.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> <strong>Semua dalam Servis Biasa</strong>
+                        </li>
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Cucian mendalam dengan chemical khas
+                        </li>
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Menghapuskan bakteria & bau kepam
+                        </li>
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Servis Unit Luar (Outdoor/Kompresor)
+                        </li>
+                    </ul>
+                </div>
+                <div class="p-4 bg-brand-50 mt-auto">
+                    <a href="https://wa.me/60194462004?text=Hai%20Mozil%20Cool%20Performance,%20saya%20nak%20tanya%20pasal%20Chemical%20Wash" target="_blank" class="block w-full text-center bg-brand-600 hover:bg-brand-700 text-white font-bold py-3 rounded-xl shadow-md transition-colors">
+                        Tempah Sekarang
+                    </a>
+                </div>
+            </div>
+
+            <!-- Pakej 3 -->
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden border border-gray-100 flex flex-col relative">
+                <div class="p-8 flex-grow">
+                    <h4 class="text-2xl font-bold text-gray-900 mb-2">Pemasangan dan Pembaikan <br><span class="text-lg font-medium text-gray-500">(Installation & Repair)</span></h4>
+                    <div class="my-6 flex items-center">
+                        <span class="text-xl text-gray-500 mr-2">Bermula</span>
+                        <span class="text-4xl font-extrabold text-brand-600">RM 80</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6">Urusan pindah aircond, pemasangan baru atau membaiki kerosakan komponen seperti kapasitor/board.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Pemasangan Aircond Baru/Terpakai
+                        </li>
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Buka & Pindah (Dismantle & Relocate)
+                        </li>
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Tukar Kapasitor (Capacitor)
+                        </li>
+                        <li class="flex items-start text-sm text-gray-700">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Topup / Isi Semula Gas (R22/R32/R410a)
+                        </li>
+                    </ul>
+                </div>
+                <div class="p-4 bg-gray-50 mt-auto">
+                    <a href="https://wa.me/60194462004?text=Hai%20Mozil%20Cool%20Performance,%20saya%20nak%20tanya%20pasal%20Pemasangan/Baikpulih" target="_blank" class="block w-full text-center bg-white border-2 border-brand-600 text-brand-600 hover:bg-brand-600 hover:text-white font-bold py-3 rounded-xl transition-colors">
+                        Mohon Sebut Harga
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <p class="text-center text-sm text-gray-500 mt-8">* Harga mungkin berbeza bergantung kepada horsepower (HP), jenis inverter/non-inverter dan jarak lokasi.</p>
+    </div>
+</section>
+
+<!-- Seksyen Bukti Masalah (Pain Points) & Solusi -->
+<section class="py-20 bg-gray-900 text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2">
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-6 leading-tight">Jangan Biarkan Aircond Rosak Merosakkan Mood Anda!</h2>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center text-lg">
+                        <div class="w-8 h-8 rounded-full bg-red-500/20 text-red-400 flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fa-solid fa-xmark"></i>
+                        </div>
+                        Tidur terganggu sebab bilik panas.
+                    </li>
+                    <li class="flex items-center text-lg">
+                        <div class="w-8 h-8 rounded-full bg-red-500/20 text-red-400 flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fa-solid fa-xmark"></i>
+                        </div>
+                        Air menitik merosakkan perabot atau dinding.
+                    </li>
+                    <li class="flex items-center text-lg">
+                        <div class="w-8 h-8 rounded-full bg-red-500/20 text-red-400 flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fa-solid fa-xmark"></i>
+                        </div>
+                        Bil elektrik melambung tinggi tanpa sebab.
+                    </li>
+                    <li class="flex items-center text-lg">
+                        <div class="w-8 h-8 rounded-full bg-red-500/20 text-red-400 flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fa-solid fa-xmark"></i>
+                        </div>
+                        Kerap selsema akibat habuk & bakteria dlm aircond.
+                    </li>
+                </ul>
+                <p class="text-brand-300 text-xl font-medium border-l-4 border-brand-500 pl-4 py-2">
+                    Biar team Mozil Cool Performance selesaikan masalah ini dalam masa kurang 2 jam!
+                </p>
+            </div>
+            
+            <div class="lg:w-1/2 w-full">
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/20">
+                    <h3 class="text-2xl font-bold mb-6 text-center">Minta Bantuan Segera</h3>
+                    <form onsubmit="event.preventDefault(); redirectToWhatsApp();" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Nama Anda</label>
+                            <input type="text" id="custName" class="w-full px-4 py-3 rounded-lg bg-white/5 border border-gray-600 focus:border-brand-400 focus:ring-1 focus:ring-brand-400 outline-none transition-colors text-white placeholder-gray-400" placeholder="Ali bin Abu" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Kawasan (Lokasi)</label>
+                            <input type="text" id="custLocation" class="w-full px-4 py-3 rounded-lg bg-white/5 border border-gray-600 focus:border-brand-400 focus:ring-1 focus:ring-brand-400 outline-none transition-colors text-white placeholder-gray-400" placeholder="Cth: Alor Setar, Jitra" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Masalah Aircond</label>
+                            <select id="custProblem" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-600 focus:border-brand-400 focus:ring-1 focus:ring-brand-400 outline-none transition-colors text-white">
+                                <option value="Kurang Sejuk">Kurang Sejuk / Tak Rasa Angin</option>
+                                <option value="Air Menitik">Air Menitik (Leaking)</option>
+                                <option value="Bising">Bunyi Bising / Bergegar</option>
+                                <option value="Tak Boleh Hidup">Langsung Tak Boleh Hidup</option>
+                                <option value="Pemasangan">Nak Pasang Aircond Baru/Pindah</option>
+                                <option value="Lain-lain">Lain-lain (Nyatakan dalam mesej)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-brand-600 hover:bg-brand-500 text-white font-bold text-lg py-4 rounded-lg shadow-lg transition-colors mt-4 flex justify-center items-center">
+                            Hantar Mesej via WhatsApp <i class="fa-brands fa-whatsapp ml-2 text-xl"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Seksyen Testimoni / Sosial Proof -->
+<section id="testimoni" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-brand-600 font-bold tracking-wide uppercase text-sm mb-2">Bukti Sosial</h2>
+            <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900">Apa Kata Pelanggan Kami?</h3>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Review 1 -->
+            <div class="bg-brand-50 p-6 rounded-2xl">
+                <div class="flex text-yellow-400 mb-4 text-sm">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-gray-700 italic mb-6">"Servis memang terbaik! Budak-budak kerja kemas, tak sepahkan rumah. Lepas buat chemical wash, aircond bilik saya terus sejuk macam kat Genting."</p>
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-brand-600 rounded-full flex items-center justify-center text-white font-bold">A</div>
+                    <div class="ml-3">
+                        <p class="text-sm font-bold text-gray-900">Ahmad Ziyad</p>
+                        <p class="text-xs text-gray-500">Alor Setar, Kedah</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Review 2 -->
+            <div class="bg-brand-50 p-6 rounded-2xl">
+                <div class="flex text-yellow-400 mb-4 text-sm">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-gray-700 italic mb-6">"Harga sangat transparent. Dorang check dulu bagitahu apa rosak, takde paksa-paksa suruh tukar barang. Memang jujur. Highly recommended Mozil Cool Performance!"</p>
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-brand-600 rounded-full flex items-center justify-center text-white font-bold">F</div>
+                    <div class="ml-3">
+                        <p class="text-sm font-bold text-gray-900">Faizah Hashim</p>
+                        <p class="text-xs text-gray-500">Jitra, Kedah</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="bg-brand-50 p-6 rounded-2xl">
+                <div class="flex text-yellow-400 mb-4 text-sm">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p class="text-gray-700 italic mb-6">"Air menitik teruk semalam. Chat pukul 8 pagi, pukul 11 dorang dah sampai. Selesaikan masalah drain pipe sumbat dengan pantas. Terbaik bos!"</p>
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-brand-600 rounded-full flex items-center justify-center text-white font-bold">R</div>
+                    <div class="ml-3">
+                        <p class="text-sm font-bold text-gray-900">Ramesh</p>
+                        <p class="text-xs text-gray-500">Sungai Petani, Kedah</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Seksyen FAQ -->
+<section id="faq" class="py-20 bg-gray-50 border-t border-gray-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-extrabold text-gray-900 mb-4">Soalan Lazim (FAQ)</h2>
+            <p class="text-gray-600">Ada kemusykilan? Lihat jawapan kepada persoalan yang sering ditanya.</p>
+        </div>
+        
+        <div class="space-y-4">
+            <!-- FAQ Item 1 -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden">
+                <button class="faq-button w-full px-6 py-4 text-left font-semibold text-gray-800 flex justify-between items-center focus:outline-none" onclick="toggleFaq('faq1')">
+                    Berapa kerap saya perlu servis aircond?
+                    <i class="fa-solid fa-chevron-down text-brand-500 transition-transform duration-300" id="icon-faq1"></i>
+                </button>
+                <div id="faq1" class="hidden px-6 pb-4 text-gray-600 text-sm">
+                    Bergantung kepada penggunaan. Untuk rumah biasa (pakai waktu malam sahaja), disarankan 4-6 bulan sekali. Untuk kegunaan ofis (siang dan malam), disarankan setiap 3 bulan untuk memanjangkan hayat aircond.
+                </div>
+            </div>
+            
+            <!-- FAQ Item 2 -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden">
+                <button class="faq-button w-full px-6 py-4 text-left font-semibold text-gray-800 flex justify-between items-center focus:outline-none" onclick="toggleFaq('faq2')">
+                    Adakah saya perlu tambah gas setiap kali servis?
+                    <i class="fa-solid fa-chevron-down text-brand-500 transition-transform duration-300" id="icon-faq2"></i>
+                </button>
+                <div id="faq2" class="hidden px-6 pb-4 text-gray-600 text-sm">
+                    TIDAK. Gas aircond (refrigerant) direka dalam sistem tertutup dan tidak akan habis jika tiada kebocoran. Jika bacaan gas rendah, itu bermakna ada bocor. Kami akan periksa paip gas sebelum sebarang proses "topup" dilakukan.
+                </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden">
+                <button class="faq-button w-full px-6 py-4 text-left font-semibold text-gray-800 flex justify-between items-center focus:outline-none" onclick="toggleFaq('faq3')">
+                    Mozil Cool Performance cover kawasan mana?
+                    <i class="fa-solid fa-chevron-down text-brand-500 transition-transform duration-300" id="icon-faq3"></i>
+                </button>
+                <div id="faq3" class="hidden px-6 pb-4 text-gray-600 text-sm">
+                    Pada masa ini, perkhidmatan kami meliputi sekitar kawasan Alor Setar, Jitra, Pendang, Gurun, dan Sungai Petani. Boleh hubungi kami untuk semak jika kawasan anda dalam liputan kami.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Final CTA -->
+<section class="py-20 bg-brand-600 text-center px-4">
+    <div class="max-w-3xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-6">Slot Minggu Ini Hampir Penuh!</h2>
+        <p class="text-brand-100 text-lg mb-8">Jangan tunggu aircond rosak baru nak cari mekanik. Tempah awal dan rasai perbezaannya hari ini. Harga jujur, kerja telus.</p>
+        <a href="https://wa.me/60194462004" target="_blank" class="inline-block bg-white text-brand-700 hover:bg-gray-100 font-bold text-xl px-10 py-5 rounded-full shadow-2xl transition-transform transform hover:scale-105">
+            <i class="fa-brands fa-whatsapp text-green-500 mr-2"></i> Tempah Slot Saya Sekarang
+        </a>
+        <p class="mt-4 text-sm text-brand-200">*Balasan pantas dalam masa 5 minit.</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+            <div class="flex items-center mb-4">
+                <div class="text-brand-500 text-2xl mr-2"><i class="fa-solid fa-snowflake"></i></div>
+                <span class="font-bold text-xl text-white tracking-tight">MOZIL COOL PERFORMANCE</span>
+            </div>
+            <p class="text-sm">Pakar penyelenggaraan sistem penyejukan (HVAC) anda. Berdaftar dan bertauliah, sedia berkhidmat untuk keselesaan ruang anda.</p>
+        </div>
+        
+        <div>
+            <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Hubungi Kami</h4>
+            <ul class="space-y-2 text-sm">
+                <li><i class="fa-solid fa-phone mr-2"></i> +60 19-446 2004</li>
+                <li><i class="fa-solid fa-envelope mr-2"></i> mozil.1511@gmail.com</li>
+                <li><i class="fa-solid fa-clock mr-2"></i> Isnin - Ahad (9 Pagi - 7 Petang)</li>
+            </ul>
+        </div>
+        
+        <div>
+            <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Ikuti Kami</h4>
+            <div class="flex space-x-4">
+                <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 pt-8 border-t border-gray-800 text-sm text-center">
+        <p>&copy; 2024 Mozil Cool Performance. Hak Cipta Terpelihara.</p>
+    </div>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/60194462004?text=Hai%20Mozil%20Cool%20Performance,%20saya%20nak%20buat%20tempahan%20servis%20aircond." target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-[0_4px_15px_rgba(34,197,94,0.4)] hover:bg-green-600 hover:scale-110 transition-all z-50 animate-bounce" style="animation-duration: 2s;">
+    <i class="fa-brands fa-whatsapp text-3xl"></i>
+</a>
+
+<!-- JavaScript Interaktif -->
+<script>
+    // Logik Menu Mobile
+    const btn = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+
+    btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+    });
+
+    // Tutup menu mobile apabila link diklik
+    const mobileLinks = menu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            menu.classList.add('hidden');
+        });
+    });
+
+    // Kesan Sticky Navbar (Tukar gaya bila skrol)
+    window.addEventListener('scroll', () => {
+        const nav = document.getElementById('navbar');
+        if (window.scrollY > 20) {
+            nav.classList.add('shadow-md');
+            nav.classList.replace('bg-white/90', 'bg-white/95');
+        } else {
+            nav.classList.remove('shadow-md');
+            nav.classList.replace('bg-white/95', 'bg-white/90');
+        }
+    });
+
+    // Logik FAQ (Accordion)
+    function toggleFaq(id) {
+        const content = document.getElementById(id);
+        const icon = document.getElementById('icon-' + id);
+        
+        if (content.classList.contains('hidden')) {
+            // Buka
+            content.classList.remove('hidden');
+            icon.classList.add('rotate-180');
+        } else {
+            // Tutup
+            content.classList.add('hidden');
+            icon.classList.remove('rotate-180');
+        }
+    }
+
+    // Hantar Borang terus ke WhatsApp
+    function redirectToWhatsApp() {
+        const name = document.getElementById('custName').value;
+        const location = document.getElementById('custLocation').value;
+        const problem = document.getElementById('custProblem').value;
+        
+        // Nombor WhatsApp Bisnes (Sila tukar ke nombor sebenar)
+        const phone = "60194462004"; 
+        
+        const message = `Hai Mozil Cool Performance!%0A%0ASaya perlukan bantuan segera.%0A*Nama:* ${name}%0A*Kawasan:* ${location}%0A*Masalah:* ${problem}%0A%0AMohon berikan sebut harga dan slot kosong. Terima kasih.`;
+        
+        const whatsappUrl = `https://wa.me/${phone}?text=${message}`;
+        window.open(whatsappUrl, '_blank');
+    }
+</script>
+</body> </html>
+
+
+Close
